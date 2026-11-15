@@ -94,7 +94,7 @@
       '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 6.5a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01z"/></svg>'+
       '<span>Questions?</span></button>'+
     '<div class="dchat-panel" id="dchatPanel" role="dialog" aria-label="Ask the Dragons" hidden>'+
-      '<div class="dchat-head"><img src="/assets/img/crest-160.png" alt="" width="25" height="31"><div><b>Ask the Dragons</b><small>Quick answers from this site</small></div>'+
+      '<div class="dchat-head"><img src="/assets/img/crest-160.png?v=3" alt="" width="25" height="28"><div><b>Ask the Dragons</b><small>Quick answers from this site</small></div>'+
       '<button class="dchat-x" type="button" aria-label="Close chat"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4-5.6-5.6L19 6.4 17.6 5 12 10.6z"/></svg></button></div>'+
       '<div class="dchat-log" role="log" aria-live="polite"></div>'+
       '<form class="dchat-in" autocomplete="off"><label class="sr" for="dchatQ">Type your question</label>'+
