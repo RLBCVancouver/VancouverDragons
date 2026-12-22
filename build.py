@@ -89,7 +89,7 @@ def r_board(d):
     return ''.join(out) + '\n      '
 
 def r_life(d):
-    li = ''.join(f'<li><span>{esc(n)}</span></li>' for n in d['members'])
+    li = ''.join(f'<li><b>{i:03d}</b><span>{esc(n)}</span></li>' for i,n in enumerate(d['members'],1))
     return f'<ul class="roll" style="margin-top:24px;grid-template-columns:1fr">{li}</ul>'
 
 def r_awards(d):
