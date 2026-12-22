@@ -723,3 +723,10 @@ form.f{background:#fff;color:var(--ink);border-radius:3px;padding:clamp(20px,3vw
 .fx-ha{font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;border:1px solid var(--line);border-radius:2px;color:var(--ink-soft)}
 .fx-ha.home{background:var(--red);border-color:var(--red);color:#fff}
 @media (max-width:560px){.fx li{grid-template-columns:76px 1fr;row-gap:8px}.fx-ha{grid-column:2;justify-self:start}}
+.roll.roll-2{grid-template-columns:1fr 1fr}
+@media (max-width:460px){.roll.roll-2{grid-template-columns:1fr}}
+.an-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.an-grid figure{margin:0}
+.an-grid .w{grid-column:span 4;aspect-ratio:3/2}
+.an-grid .s{grid-column:span 3;aspect-ratio:1}
+@media (max-width:700px){.an-grid .w{grid-column:span 12}.an-grid .s{grid-column:span 6}}
